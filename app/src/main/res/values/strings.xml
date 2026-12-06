@@ -84,7 +84,7 @@
     <string name="profile_title">Profil</string>
     <string name="profile_app_section">Aplikasi</string>
     <string name="profile_version_label">Versi aplikasi</string>
-    <string name="profile_version_value">1.0</string>
+    <string name="profile_version_value">1.0.0</string>
 
     <!-- Pengingat & notifikasi -->
     <string name="reminder_section">Pengingat</string>
