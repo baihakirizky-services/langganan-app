@@ -21,17 +21,53 @@
     <string name="hint_password">Kata sandi</string>
     <string name="hint_password_confirm">Ulangi kata sandi</string>
 
-    <!-- Halaman beranda (sementara) -->
+    <!-- Halaman beranda -->
+    <string name="home_title">Langganan</string>
     <string name="home_greeting">Halo, %1$s</string>
-    <string name="home_account_section">Akun</string>
-    <string name="home_placeholder">Daftar langganan akan muncul di sini pada tahap berikutnya.</string>
+    <string name="home_total_label">Total per bulan</string>
+    <string name="home_total_count">%1$d langganan aktif</string>
+    <string name="home_section_list">Semua langganan</string>
+    <string name="home_empty_title">Belum ada langganan</string>
+    <string name="home_empty_message">Ketuk tombol + di pojok kanan atas untuk menambahkan langganan pertama kamu.</string>
+    <string name="home_error_message">Gagal memuat data. Periksa koneksi internet kamu lalu coba lagi.</string>
+    <string name="try_again">Coba lagi</string>
+    <string name="add">Tambah</string>
+    <string name="account">Akun</string>
+    <string name="item_info">%1$s · %2$s</string>
+    <string name="item_due">Tagih %1$s</string>
     <string name="logout">Keluar</string>
     <string name="logout_confirm_title">Keluar dari akun?</string>
-    <string name="logout_confirm_message">Kamu perlu masuk lagi untuk melihat langganan kamu.</string>
+    <string name="logout_confirm_message">Kamu masuk sebagai %1$s. Kamu perlu masuk lagi untuk melihat langganan kamu.</string>
     <string name="cancel">Batal</string>
     <string name="default_user_name">Pengguna</string>
 
+    <!-- Form tambah / edit langganan -->
+    <string name="form_title_add">Tambah Langganan</string>
+    <string name="form_title_edit">Edit Langganan</string>
+    <string name="save">Simpan</string>
+    <string name="hint_service_name">Nama layanan (mis. Netflix)</string>
+    <string name="hint_price">Harga</string>
+    <string name="prefix_rupiah">Rp</string>
+    <string name="hint_category">Kategori</string>
+    <string name="label_cycle">Siklus tagihan</string>
+    <string name="cycle_monthly">Bulanan</string>
+    <string name="cycle_yearly">Tahunan</string>
+    <string name="hint_due_date">Tanggal tagihan berikutnya</string>
+    <string name="hint_note">Catatan (opsional)</string>
+    <string name="pick_date">Pilih tanggal tagihan</string>
+    <string name="delete_subscription">Hapus Langganan</string>
+    <string name="delete_confirm_title">Hapus langganan ini?</string>
+    <string name="delete_confirm_message">"%1$s" akan dihapus permanen.</string>
+    <string name="delete">Hapus</string>
+    <string name="saved">Langganan tersimpan</string>
+    <string name="deleted">Langganan dihapus</string>
+    <string name="save_failed">Gagal menyimpan. Coba lagi.</string>
+    <string name="delete_failed">Gagal menghapus. Coba lagi.</string>
+
     <!-- Pesan validasi -->
+    <string name="error_price_invalid">Masukkan harga yang benar</string>
+    <string name="error_pick_category">Pilih salah satu kategori</string>
+    <string name="error_pick_date">Pilih tanggal tagihan</string>
     <string name="error_required">Kolom ini wajib diisi</string>
     <string name="error_email_format">Format email tidak valid</string>
     <string name="error_password_short">Kata sandi minimal 6 karakter</string>

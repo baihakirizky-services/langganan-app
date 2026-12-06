@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Warna latar tombol pilihan (Bulanan/Tahunan): biru jika dipilih -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/ios_blue" android:state_checked="true" />
+    <item android:color="@color/bg_card" />
+</selector>

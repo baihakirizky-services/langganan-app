@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pilihan kategori langganan -->
+    <string-array name="daftar_kategori">
+        <item>Hiburan</item>
+        <item>Musik</item>
+        <item>Internet</item>
+        <item>Cicilan</item>
+        <item>Pendidikan</item>
+        <item>Lainnya</item>
+    </string-array>
+</resources>
