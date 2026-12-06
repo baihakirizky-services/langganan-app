@@ -1,0 +1,34 @@
+# ================================
+#  .gitignore - Proyek Langganan
+# ================================
+
+# --- Hasil build Gradle (dibuat ulang otomatis, ukurannya besar) ---
+.gradle/
+build/
+/app/build/
+/captures
+.externalNativeBuild/
+.cxx/
+.kotlin/
+
+# --- Pengaturan pribadi Android Studio ---
+*.iml
+.idea/
+local.properties
+
+# --- RAHASIA: jangan pernah di-commit ---
+app/google-services.json
+*.jks
+*.keystore
+keystore.properties
+
+# --- File APK/AAB (diunggah ke GitHub Releases, bukan ke repo) ---
+*.apk
+*.aab
+app/release/
+app/debug/
+
+# --- File sistem ---
+.DS_Store
+Thumbs.db
+*.log

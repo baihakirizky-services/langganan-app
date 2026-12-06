@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Langganan</string>
+
+    <!-- Login -->
+    <string name="login_title">Masuk</string>
+    <string name="login_subtitle">Pantau semua langganan dan tagihan rutin kamu di satu tempat.</string>
+    <string name="login_button">Masuk</string>
+    <string name="login_no_account">Belum punya akun?</string>
+    <string name="login_go_register">Daftar</string>
+
+    <!-- Registrasi -->
+    <string name="register_title">Buat Akun</string>
+    <string name="register_subtitle">Cuma butuh beberapa detik.</string>
+    <string name="register_button">Buat Akun</string>
+    <string name="back">Kembali</string>
+
+    <!-- Kolom input -->
+    <string name="hint_name">Nama</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Kata sandi</string>
+    <string name="hint_password_confirm">Ulangi kata sandi</string>
+
+    <!-- Halaman beranda (sementara) -->
+    <string name="home_greeting">Halo, %1$s</string>
+    <string name="home_account_section">Akun</string>
+    <string name="home_placeholder">Daftar langganan akan muncul di sini pada tahap berikutnya.</string>
+    <string name="logout">Keluar</string>
+    <string name="logout_confirm_title">Keluar dari akun?</string>
+    <string name="logout_confirm_message">Kamu perlu masuk lagi untuk melihat langganan kamu.</string>
+    <string name="cancel">Batal</string>
+    <string name="default_user_name">Pengguna</string>
+
+    <!-- Pesan validasi -->
+    <string name="error_required">Kolom ini wajib diisi</string>
+    <string name="error_email_format">Format email tidak valid</string>
+    <string name="error_password_short">Kata sandi minimal 6 karakter</string>
+    <string name="error_password_mismatch">Kata sandi tidak sama</string>
+
+    <!-- Pesan error dari Firebase -->
+    <string name="error_network">Tidak ada koneksi internet. Periksa jaringan kamu lalu coba lagi.</string>
+    <string name="error_wrong_credentials">Email atau kata sandi salah.</string>
+    <string name="error_email_used">Email ini sudah terdaftar. Silakan masuk.</string>
+    <string name="error_weak_password">Kata sandi terlalu lemah.</string>
+    <string name="error_too_many">Terlalu banyak percobaan. Coba lagi beberapa saat lagi.</string>
+    <string name="error_unknown">Terjadi kesalahan. Coba lagi.</string>
+</resources>

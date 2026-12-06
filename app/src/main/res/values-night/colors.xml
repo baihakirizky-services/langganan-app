@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Palet warna resmi iOS (mode gelap) - otomatis dipakai saat dark mode -->
+<resources>
+    <color name="ios_blue">#0A84FF</color>
+    <color name="ios_indigo">#5E5CE6</color>
+    <color name="ios_red">#FF453A</color>
+    <color name="ios_green">#30D158</color>
+    <color name="ios_orange">#FF9F0A</color>
+
+    <color name="bg_grouped">#000000</color>
+    <color name="bg_card">#1C1C1E</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8E8E93</color>
+    <color name="separator">#38383A</color>
+    <color name="white">#FFFFFF</color>
+</resources>
