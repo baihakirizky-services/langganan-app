@@ -166,4 +166,11 @@
     <style name="TextAppearance.Langganan.Nilai" parent="TextAppearance.Langganan.Body">
         <item name="android:textColor">@color/text_secondary</item>
     </style>
+
+    <!-- Saklar on/off ala iPhone: bulatan putih, jalur hijau -->
+    <style name="Widget.Langganan.Saklar" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+        <item name="thumbTint">@color/white</item>
+        <item name="trackTint">@color/saklar_jalur</item>
+        <item name="trackDecorationTint">@android:color/transparent</item>
+    </style>
 </resources>

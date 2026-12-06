@@ -48,6 +48,9 @@ dependencies {
     implementation("androidx.constraintlayout:constraintlayout:2.2.0")
     implementation("androidx.recyclerview:recyclerview:1.3.2")
 
+    // Penjadwal tugas latar belakang (untuk pengingat harian)
+    implementation("androidx.work:work-runtime-ktx:2.9.1")
+
     // Firebase (login + database)
     implementation(platform("com.google.firebase:firebase-bom:34.0.0"))
     implementation("com.google.firebase:firebase-auth")

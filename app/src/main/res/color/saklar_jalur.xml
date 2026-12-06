@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Warna jalur saklar: hijau jika menyala (seperti iPhone) -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/ios_green" android:state_checked="true" />
+    <item android:color="@color/separator" />
+</selector>

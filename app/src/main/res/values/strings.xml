@@ -86,6 +86,21 @@
     <string name="profile_version_label">Versi aplikasi</string>
     <string name="profile_version_value">1.0</string>
 
+    <!-- Pengingat & notifikasi -->
+    <string name="reminder_section">Pengingat</string>
+    <string name="reminder_switch">Pengingat tagihan</string>
+    <string name="reminder_switch_desc">Notifikasi saat tagihan jatuh tempo besok dan hari ini</string>
+    <string name="reminder_test">Kirim notifikasi uji</string>
+    <string name="reminder_channel_name">Pengingat tagihan</string>
+    <string name="reminder_channel_desc">Mengingatkan langganan yang akan jatuh tempo</string>
+    <string name="reminder_title_tomorrow">%1$s jatuh tempo besok</string>
+    <string name="reminder_title_today">%1$s jatuh tempo hari ini</string>
+    <string name="reminder_body">Tagihan %1$s · %2$s</string>
+    <string name="reminder_test_title">Pengingat aktif</string>
+    <string name="reminder_test_body">Kamu akan diingatkan sebelum tagihan langganan jatuh tempo.</string>
+    <string name="reminder_on">Pengingat tagihan diaktifkan</string>
+    <string name="permission_denied">Izin notifikasi ditolak. Aplikasi tetap bisa dipakai, tapi pengingat tidak aktif. Kamu bisa mengizinkannya lewat Pengaturan HP.</string>
+
     <!-- Form tambah / edit langganan -->
     <string name="form_title_add">Tambah Langganan</string>
     <string name="form_title_edit">Edit Langganan</string>

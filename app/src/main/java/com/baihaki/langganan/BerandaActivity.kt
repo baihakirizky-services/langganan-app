@@ -1,8 +1,11 @@
 package com.baihaki.langganan
 
+import android.Manifest
 import android.content.Intent
+import android.os.Build
 import android.os.Bundle
 import androidx.activity.OnBackPressedCallback
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
 import androidx.fragment.app.Fragment
 import com.baihaki.langganan.databinding.ActivityBerandaBinding
@@ -13,6 +16,19 @@ import com.google.firebase.auth.FirebaseAuth
 class BerandaActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityBerandaBinding
+
+    // Untuk meminta izin notifikasi saat aplikasi berjalan (runtime)
+    private val mintaIzin = registerForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) { diizinkan ->
+        if (diizinkan) {
+            Pengingat.jadwalkan(this)
+            Pengingat.cekSekarang(this)
+        } else {
+            // Izin ditolak: pengingat dimatikan, aplikasi tetap berjalan normal
+            Pengingat.simpanAktif(this, false)
+        }
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -32,6 +48,7 @@ class BerandaActivity : AppCompatActivity() {
         // (Saat layar diputar, Android otomatis mengembalikan halaman terakhir.)
         if (savedInstanceState == null) {
             tampilkanHalaman(BerandaFragment())
+            siapkanPengingat()
         }
 
         // Saat menu bawah diketuk, ganti halamannya
@@ -54,6 +71,21 @@ class BerandaActivity : AppCompatActivity() {
                 }
             }
         })
+    }
+
+    // Siapkan pengingat tagihan (kalau pengguna belum mematikannya)
+    private fun siapkanPengingat() {
+        Pengingat.buatSaluran(this)
+        if (!Pengingat.aktif(this)) {
+            return
+        }
+
+        if (Pengingat.izinDiberikan(this)) {
+            Pengingat.jadwalkan(this)
+            Pengingat.cekSekarang(this)
+        } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            mintaIzin.launch(Manifest.permission.POST_NOTIFICATIONS)
+        }
     }
 
     private fun tampilkanHalaman(halaman: Fragment) {
