@@ -36,6 +36,10 @@
             android:exported="false" />
 
         <activity
+            android:name=".DetailLanggananActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".FormLanggananActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />

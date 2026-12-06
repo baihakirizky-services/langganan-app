@@ -120,4 +120,50 @@
         <item name="android:textStyle">bold</item>
         <item name="android:textColor">@color/text_primary</item>
     </style>
+
+    <!-- Kolom pencarian abu-abu membulat ala iOS -->
+    <style name="Widget.Langganan.Cari" parent="Widget.Material3.TextInputLayout.FilledBox.Dense">
+        <item name="boxBackgroundColor">@color/cari_latar</item>
+        <item name="boxStrokeWidth">0dp</item>
+        <item name="boxStrokeWidthFocused">0dp</item>
+        <item name="boxCornerRadiusTopStart">10dp</item>
+        <item name="boxCornerRadiusTopEnd">10dp</item>
+        <item name="boxCornerRadiusBottomStart">10dp</item>
+        <item name="boxCornerRadiusBottomEnd">10dp</item>
+        <item name="hintEnabled">false</item>
+        <item name="startIconTint">@color/text_secondary</item>
+        <item name="endIconTint">@color/text_secondary</item>
+    </style>
+
+    <!-- Chip kategori: biru jika dipilih -->
+    <style name="Widget.Langganan.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/segmen_latar</item>
+        <item name="android:textColor">@color/chip_teks</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipCornerRadius">16dp</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- Menu bawah ala tab bar iPhone -->
+    <style name="Widget.Langganan.MenuBawah" parent="Widget.Material3.BottomNavigationView">
+        <item name="backgroundTint">@color/bg_card</item>
+        <item name="itemIconTint">@color/nav_warna</item>
+        <item name="itemTextColor">@color/nav_warna</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.Langganan.MenuBawah.Indikator</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <!-- Hilangkan "pil" latar ikon aktif agar mirip iOS -->
+    <style name="Widget.Langganan.MenuBawah.Indikator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@android:color/transparent</item>
+    </style>
+
+    <!-- Baris label-nilai di halaman detail -->
+    <style name="TextAppearance.Langganan.Label" parent="TextAppearance.Langganan.Body" />
+
+    <style name="TextAppearance.Langganan.Nilai" parent="TextAppearance.Langganan.Body">
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
 </resources>

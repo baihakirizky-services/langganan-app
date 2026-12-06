@@ -41,6 +41,51 @@
     <string name="cancel">Batal</string>
     <string name="default_user_name">Pengguna</string>
 
+    <!-- Menu bawah -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_summary">Ringkasan</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Pencarian & filter -->
+    <string name="search_hint">Cari langganan</string>
+    <string name="filter_all">Semua</string>
+    <string name="cat_hiburan">Hiburan</string>
+    <string name="cat_musik">Musik</string>
+    <string name="cat_internet">Internet</string>
+    <string name="cat_cicilan">Cicilan</string>
+    <string name="cat_pendidikan">Pendidikan</string>
+    <string name="cat_lainnya">Lainnya</string>
+    <string name="not_found_title">Tidak ditemukan</string>
+    <string name="not_found_message">Tidak ada langganan yang cocok dengan pencarian atau filter kamu.</string>
+
+    <!-- Halaman detail -->
+    <string name="edit">Edit</string>
+    <string name="detail_category">Kategori</string>
+    <string name="detail_cycle">Siklus</string>
+    <string name="detail_due">Tagihan berikutnya</string>
+    <string name="detail_remaining">Sisa waktu</string>
+    <string name="detail_note">Catatan</string>
+    <string name="per_month">/ bulan</string>
+    <string name="per_year">/ tahun</string>
+    <string name="days_left">%1$d hari lagi</string>
+    <string name="due_tomorrow">Besok</string>
+    <string name="due_today">Hari ini</string>
+    <string name="overdue">Terlewat %1$d hari</string>
+
+    <!-- Halaman ringkasan -->
+    <string name="summary_title">Ringkasan</string>
+    <string name="summary_yearly">Total per tahun</string>
+    <string name="summary_by_category">Per kategori</string>
+    <string name="summary_nearest">Tagihan terdekat</string>
+    <string name="summary_empty">Belum ada langganan untuk diringkas.</string>
+    <string name="summary_category_amount">%1$s · %2$d%%</string>
+
+    <!-- Halaman profil -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_app_section">Aplikasi</string>
+    <string name="profile_version_label">Versi aplikasi</string>
+    <string name="profile_version_value">1.0</string>
+
     <!-- Form tambah / edit langganan -->
     <string name="form_title_add">Tambah Langganan</string>
     <string name="form_title_edit">Edit Langganan</string>

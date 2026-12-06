@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tiga menu di bagian bawah layar -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menuBeranda"
+        android:icon="@drawable/ic_rumah"
+        android:title="@string/nav_home" />
+    <item
+        android:id="@+id/menuRingkasan"
+        android:icon="@drawable/ic_grafik"
+        android:title="@string/nav_summary" />
+    <item
+        android:id="@+id/menuProfil"
+        android:icon="@drawable/ic_akun"
+        android:title="@string/nav_profile" />
+</menu>

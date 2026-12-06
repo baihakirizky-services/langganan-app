@@ -16,6 +16,7 @@
     <color name="bg_card">#1C1C1E</color>
     <color name="text_primary">#FFFFFF</color>
     <color name="text_secondary">#8E8E93</color>
+    <color name="cari_latar">#1C1C1E</color>
     <color name="separator">#38383A</color>
     <color name="white">#FFFFFF</color>
 </resources>

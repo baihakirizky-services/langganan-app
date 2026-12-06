@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Satu baris kategori di halaman Ringkasan -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="10dp">
+
+    <View
+        android:id="@+id/titikWarna"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:background="@drawable/bg_lingkaran"
+        app:layout_constraintBottom_toBottomOf="@id/teksNamaKategori"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/teksNamaKategori" />
+
+    <TextView
+        android:id="@+id/teksNamaKategori"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="8dp"
+        android:textAppearance="@style/TextAppearance.Langganan.Body"
+        app:layout_constraintEnd_toStartOf="@id/teksJumlahKategori"
+        app:layout_constraintStart_toEndOf="@id/titikWarna"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/teksJumlahKategori"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.Langganan.Secondary"
+        app:layout_constraintBottom_toBottomOf="@id/teksNamaKategori"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/teksNamaKategori" />
+
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/barPersen"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:max="100"
+        app:trackColor="@color/separator"
+        app:trackCornerRadius="4dp"
+        app:trackThickness="6dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/teksNamaKategori" />
+</androidx.constraintlayout.widget.ConstraintLayout>
